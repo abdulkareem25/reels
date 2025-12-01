@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Reels</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="reels-container" id="reelsContainer">
+        <div class="top-bar">
+            <div class="top-bar-title">Reels</div>
+            <i class="ri-camera-line camera-icon"></i>
+        </div>
+        <div class="reel-video">
+            <div class="video-placeholder"></div>
+        </div>
+
+        <div class="reel-overlay">
+            <div class="user-info">
+                <div class="avatar"></div>
+                <div class="username">xxxxxxxx</div>
+                <button class="follow-btn">Follow</button>
+            </div>
+            <div class="caption">how are you welcome</div>
+            <div class="music-info">
+                <i class="ri-music-2-line"></i>
+                <span>musiiiiii</span>
+            </div>
+        </div>
+
+        <div class="actions">
+            <div class="action-btn" >
+                <i class="ri-heart-3-line action-icon" id="like-${data.id}"></i>
+                <span class="action-count" id="like-count-${data.id}">4567876</span>
+            </div>
+            <div class="action-btn" onclick="showComments()">
+                <i class="ri-chat-3-line action-icon"></i>
+                <span class="action-count">567</span>
+            </div>
+            <div class="action-btn" onclick="showShare()">
+                <i class="ri-share-forward-line action-icon"></i>
+                <span class="action-count">876567</span>
+            </div>
+            <div class="action-btn" onclick="toggleSave()">
+                <i class="ri-bookmark-line action-icon"></i>
+            </div>
+            <div class="action-btn">
+                <div class="music-disc">
+                    <i class="ri-music-2-line" style="color: white; font-size: 16px;"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
